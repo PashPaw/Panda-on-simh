@@ -15,3 +15,5 @@ Instructions, and a prepared image, can be found here:
 - Prepared Image: https://typebehind.wordpress.com/2022/05/14/more-on-the-panda-distribution-running-on-simh/
 
 - Networking: https://typebehind.wordpress.com/2022/05/15/networking-on-the-simh-v4-kl-10b-simulator-with-the-panda-distribution/
+
+Run ./extract.sh to reconstruct the tarball for the prepared images.
